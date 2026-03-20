@@ -1,0 +1,7 @@
+quanlyhocsinh.KhoiXaHoi@3dddc6a7XH01 Phạm Học 30/01/2004 Nam 12A 9.0 7.08.5 8.166667
+quanlyhocsinh.KhoiTuNhien@237c2464TN03 Thái Như 07/12/2004 Nữ 12A 5.8 6.76.0 6.1666665
+quanlyhocsinh.KhoiXaHoi@d981b91XH02 Bảo Hân 20/02/2004 Nữ 12B 7.0 8.17.0 7.366667
+quanlyhocsinh.KhoiTuNhien@40a3314fTN01 Minh Quân 12/05/2004 Nam 12A 7.0 6.08.0 7.0
+quanlyhocsinh.KhoiXaHoi@503f121eXH03 Ngô Quỳnh 02/09/2004 Nữ 12B 8.0 8.39.0 8.433333
+quanlyhocsinh.KhoiTuNhien@12224379TN02 Văn Minh 05/04/2004 Nam 12B 8.1 9.07.0 8.033334
+quanlyhocsinh.KhoiTuNhien@5f2b963fTN04 Huỳnh Đức 04/07/2004 Nam 12A 6.0 8.07.2 7.066667
